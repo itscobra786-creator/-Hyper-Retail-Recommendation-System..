@@ -1,6 +1,8 @@
-# -Hyper-Retail-Recommendation-System..
+# Hyper-Personalized-Retail-Cross-Sell-Upsell-Engine..
 An end-to-end Data Science and Machine Learning project for predicting the next product purchase using the Insta cart dataset.
+
 README
+
 Project title
 Business problem
 Objectives
